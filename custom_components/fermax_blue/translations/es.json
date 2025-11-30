@@ -1,0 +1,33 @@
+{
+    "title": "Fermax Blue",
+    "config": {
+        "step": {
+            "user": {
+                "title": "Cuenta Fermax Blue",
+                "description": "Introduce las credenciales de tu cuenta Fermax Blue.",
+                "data": {
+                    "username": "Usuario (Email)",
+                    "password": "Contraseña"
+                }
+            },
+            "reauth_confirm": {
+                "title": "Re-autenticar Fermax Blue",
+                "description": "Tu sesión ha expirado. Por favor, introduce tus credenciales de nuevo.",
+                "data": {
+                    "username": "Usuario (Email)",
+                    "password": "Contraseña"
+                }
+            }
+        },
+        "error": {
+            "invalid_auth": "Usuario o contraseña incorrectos",
+            "cannot_connect": "No se pudo conectar a los servidores de Fermax Blue",
+            "no_devices": "No se encontraron dispositivos en tu cuenta Fermax Blue",
+            "unknown": "Ocurrió un error inesperado"
+        },
+        "abort": {
+            "already_configured": "Esta cuenta ya está configurada",
+            "reauth_successful": "Re-autenticación exitosa"
+        }
+    }
+}

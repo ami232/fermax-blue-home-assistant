@@ -1,0 +1,15 @@
+{
+    "domain": "fermax_blue",
+    "name": "Fermax Blue",
+    "version": "1.0.0",
+    "documentation": "https://github.com/ami232/fermax-blue-home-assistant",
+    "issue_tracker": "https://github.com/ami232/fermax-blue-home-assistant/issues",
+    "requirements": [
+        "aiohttp>=3.8.0"
+    ],
+    "codeowners": [
+        "@ami232"
+    ],
+    "config_flow": true,
+    "iot_class": "cloud_polling"
+}
